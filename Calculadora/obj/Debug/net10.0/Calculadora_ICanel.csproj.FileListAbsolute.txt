@@ -1,0 +1,14 @@
+C:\Documentos Ivan\U Regional\Procesos y Algoritmos II\Ejemplo en clase\Calculadora\Calculadora\bin\Debug\net10.0\Calculadora_ICanel.exe
+C:\Documentos Ivan\U Regional\Procesos y Algoritmos II\Ejemplo en clase\Calculadora\Calculadora\bin\Debug\net10.0\Calculadora_ICanel.deps.json
+C:\Documentos Ivan\U Regional\Procesos y Algoritmos II\Ejemplo en clase\Calculadora\Calculadora\bin\Debug\net10.0\Calculadora_ICanel.runtimeconfig.json
+C:\Documentos Ivan\U Regional\Procesos y Algoritmos II\Ejemplo en clase\Calculadora\Calculadora\bin\Debug\net10.0\Calculadora_ICanel.dll
+C:\Documentos Ivan\U Regional\Procesos y Algoritmos II\Ejemplo en clase\Calculadora\Calculadora\bin\Debug\net10.0\Calculadora_ICanel.pdb
+C:\Documentos Ivan\U Regional\Procesos y Algoritmos II\Ejemplo en clase\Calculadora\Calculadora\obj\Debug\net10.0\Calculadora_ICanel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Documentos Ivan\U Regional\Procesos y Algoritmos II\Ejemplo en clase\Calculadora\Calculadora\obj\Debug\net10.0\Calculadora_ICanel.AssemblyInfoInputs.cache
+C:\Documentos Ivan\U Regional\Procesos y Algoritmos II\Ejemplo en clase\Calculadora\Calculadora\obj\Debug\net10.0\Calculadora_ICanel.AssemblyInfo.cs
+C:\Documentos Ivan\U Regional\Procesos y Algoritmos II\Ejemplo en clase\Calculadora\Calculadora\obj\Debug\net10.0\Calculadora_ICanel.csproj.CoreCompileInputs.cache
+C:\Documentos Ivan\U Regional\Procesos y Algoritmos II\Ejemplo en clase\Calculadora\Calculadora\obj\Debug\net10.0\Calculadora_ICanel.dll
+C:\Documentos Ivan\U Regional\Procesos y Algoritmos II\Ejemplo en clase\Calculadora\Calculadora\obj\Debug\net10.0\refint\Calculadora_ICanel.dll
+C:\Documentos Ivan\U Regional\Procesos y Algoritmos II\Ejemplo en clase\Calculadora\Calculadora\obj\Debug\net10.0\Calculadora_ICanel.pdb
+C:\Documentos Ivan\U Regional\Procesos y Algoritmos II\Ejemplo en clase\Calculadora\Calculadora\obj\Debug\net10.0\Calculadora_ICanel.genruntimeconfig.cache
+C:\Documentos Ivan\U Regional\Procesos y Algoritmos II\Ejemplo en clase\Calculadora\Calculadora\obj\Debug\net10.0\ref\Calculadora_ICanel.dll

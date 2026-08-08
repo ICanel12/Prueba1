@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Documentos Ivan\\U Regional\\Procesos y Algoritmos II\\Ejemplo en clase\\Calculadora\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{442746C1-0119-4663-8A16-3299FDB2BFBC}|Calculadora\\Calculadora.csproj|c:\\documentos ivan\\u regional\\procesos y algoritmos ii\\ejemplo en clase\\calculadora\\calculadora\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{442746C1-0119-4663-8A16-3299FDB2BFBC}|Calculadora\\Calculadora.csproj|solutionrelative:calculadora\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{442746C1-0119-4663-8A16-3299FDB2BFBC}|Calculadora\\Calculadora_ICanel.csproj|c:\\documentos ivan\\u regional\\procesos y algoritmos ii\\ejemplo en clase\\calculadora\\calculadora\\calculadora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{442746C1-0119-4663-8A16-3299FDB2BFBC}|Calculadora\\Calculadora_ICanel.csproj|solutionrelative:calculadora\\calculadora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Calculadora.cs",
+              "DocumentMoniker": "C:\\Documentos Ivan\\U Regional\\Procesos y Algoritmos II\\Ejemplo en clase\\Calculadora\\Calculadora\\Calculadora.cs",
+              "RelativeDocumentMoniker": "Calculadora\\Calculadora.cs",
+              "ToolTip": "C:\\Documentos Ivan\\U Regional\\Procesos y Algoritmos II\\Ejemplo en clase\\Calculadora\\Calculadora\\Calculadora.cs",
+              "RelativeToolTip": "Calculadora\\Calculadora.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwCMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:13:25.659Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Documentos Ivan\\U Regional\\Procesos y Algoritmos II\\Ejemplo en clase\\Calculadora\\Calculadora\\Program.cs",
+              "RelativeDocumentMoniker": "Calculadora\\Program.cs",
+              "ToolTip": "C:\\Documentos Ivan\\U Regional\\Procesos y Algoritmos II\\Ejemplo en clase\\Calculadora\\Calculadora\\Program.cs",
+              "RelativeToolTip": "Calculadora\\Program.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwDUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-31T19:10:27.301Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
